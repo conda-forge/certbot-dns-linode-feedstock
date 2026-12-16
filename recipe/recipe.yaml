@@ -1,5 +1,5 @@
 context:
-  version: "5.11.0"
+  version: "5.12.0"
 
 package:
   name: certbot-dns-linode
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/certbot-dns-linode/certbot_dns_linode-${{ version }}.tar.gz
-  sha256: 2bb07f8fdf11c769ee71a441b741c2d52d25e7ef8bdec10e15c955bd52a319e5
+  sha256: c96be45bc3a19eb75c0ea75634ed6e8a4c76f2476ff6d014dd63654b83e6c4da
 
 build:
   noarch: python
